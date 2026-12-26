@@ -1,0 +1,54 @@
+<idea-plugin>
+  <id>local.warmparchment.theme</id>
+  <name>Warm Parchment Theme</name>
+  <version>1.0.28</version>
+  <vendor>Warm Parchment</vendor>
+  <idea-version since-build="253"/>
+  <depends>com.intellij.modules.platform</depends>
+  <description><![CDATA[
+    <p>Two themes for IntelliJ Platform IDEs inspired by parchment, handwritten manuscripts, and charcoal.</p>
+    <p>Warm Parchment pairs a light paper background with dark ink. Warm Charcoal uses a warm, dark canvas with subtle copper accents.</p>
+    <p>Both include an editor color scheme and coordinated colors for the IDE, Git diff, and terminal.</p>
+  ]]></description>
+  <change-notes><![CDATA[
+    <p>1.0.28</p>
+    <p>Improve contrast for Info, Debug and Warning messages in the Warm Parchment log console with the theme's existing terminal colors.</p>
+    <p>1.0.27</p>
+    <p>Refresh Warm Charcoal with neutral charcoal surfaces, Islands Dark-inspired syntax colors, and distinct editor highlights.</p>
+    <p>1.0.26</p>
+    <p>Restore syntax contrast, refine occurrence highlights, and underline warnings in Warm Charcoal.</p>
+    <p>1.0.25</p>
+    <p>Soften Java syntax colors and editor highlights in Warm Charcoal.</p>
+    <p>1.0.24</p>
+    <p>Refine Java syntax colors and editor highlights, and soften window chrome and parameter hints in Warm Charcoal.</p>
+    <p>1.0.23</p>
+    <p>Italicize Java static method calls in the main text color, soften parameter hints, and lighten window chrome in Warm Parchment.</p>
+    <p>1.0.22</p>
+    <p>Distinguish warnings, search results, matching braces, and identifier reads and writes in the Warm Parchment editor.</p>
+    <p>1.0.21</p>
+    <p>Use the regular-weight blue of Islands Light for Java keywords in Warm Parchment.</p>
+    <p>1.0.20</p>
+    <p>Highlight Java fields in purple, italicize static fields and constants, and show numeric literals in blue in Warm Parchment.</p>
+    <p>1.0.19</p>
+    <p>Deepen keywords and soften comments and line numbers in Warm Parchment. Keep the current line number dark.</p>
+    <p>1.0.18</p>
+    <p>Use the main text color for ordinary method calls, class and interface names, punctuation and operators in Warm Parchment. Keep method declarations in bold teal.</p>
+    <p>1.0.17</p>
+    <p>Increase warning background contrast on normal and active lines in both editor schemes.</p>
+    <p>1.0.16</p>
+    <p>Highlight warnings with a warm background in both editors. Keep error underlines and warning markers in the scrollbar.</p>
+    <p>1.0.15</p>
+    <ul>
+      <li>Distinguish hovered, selected and inactive rows in both themes. Improve selection visibility in the editor, completion list and terminal.</li>
+      <li>Give form controls warmer outlines and make error and warning borders easier to identify.</li>
+      <li>Soften Git Log graph colors while keeping branch labels and file status colors unchanged.</li>
+      <li>Add a parchment and pen nib plugin icon.</li>
+    </ul>
+  ]]></change-notes>
+  <extensions defaultExtensionNs="com.intellij">
+    <themeProvider id="1fc0caac-17c9-461d-89f1-9ce18ccfc70a" path="/themes/warm-light.theme.json"/>
+    <themeProvider id="8d0895f9-4d53-48e0-87a5-15111935c400" path="/themes/warm-dark.theme.json"/>
+    <bundledColorScheme id="Warm Parchment" path="/schemes/warm-light"/>
+    <bundledColorScheme id="Warm Charcoal" path="/schemes/warm-dark"/>
+  </extensions>
+</idea-plugin>

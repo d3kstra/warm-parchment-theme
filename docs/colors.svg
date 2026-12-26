@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="292" viewBox="0 0 1080 292" role="img" aria-labelledby="title">
+  <title id="title">Java editor colors in Warm Parchment and Warm Charcoal</title>
+  <g transform="translate(0 0)">
+    <rect width="532" height="292" rx="14" fill="#F8F6F0"/>
+    <path d="M0 14Q0 0 14 0H518Q532 0 532 14V58H0Z" fill="#F3F0E7"/>
+    <circle cx="30" cy="29" r="6" fill="#91442F"/>
+    <text x="50" y="36" font-family="system-ui,sans-serif" font-size="21" font-weight="600" fill="#23221F">Warm Parchment</text>
+    <rect y="193" width="532" height="32" fill="#F2EEE4"/>
+    <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#23221F">
+      <g fill="#938E84" text-anchor="end">
+        <text x="36" y="100">1</text>
+        <text x="36" y="129">2</text>
+        <text x="36" y="158">3</text>
+        <text x="36" y="187">4</text>
+        <text x="36" y="216">5</text>
+        <text x="36" y="245">6</text>
+        <text x="36" y="274">7</text>
+      </g>
+      <text x="60" y="100"><tspan fill="#0033B3">class</tspan> Notebook {</text>
+      <text x="82" y="129" fill="#776F64">// Label the next page</text>
+      <text x="82" y="158">String <tspan fill="#105E65" font-weight="bold">nextPage</tspan>(<tspan fill="#0033B3">int</tspan> page) {</text>
+      <text x="104" y="187"><tspan fill="#0033B3">int</tspan> next = page + <tspan fill="#1750EB">1</tspan>;</text>
+      <text x="104" y="216"><tspan fill="#0033B3">return</tspan> <tspan fill="#2D623D">"Page "</tspan> + next;</text>
+      <text x="82" y="245">}</text>
+      <text x="60" y="274">}</text>
+    </g>
+  </g>
+  <g transform="translate(548 0)">
+    <rect width="532" height="292" rx="14" fill="#1F1E1D"/>
+    <path d="M0 14Q0 0 14 0H518Q532 0 532 14V58H0Z" fill="#242323"/>
+    <circle cx="30" cy="29" r="6" fill="#C9937A"/>
+    <text x="50" y="36" font-family="system-ui,sans-serif" font-size="21" font-weight="600" fill="#C5C4C1">Warm Charcoal</text>
+    <rect y="193" width="532" height="32" fill="#282726"/>
+    <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="18" fill="#C5C4C1">
+      <g fill="#676665" text-anchor="end">
+        <text x="36" y="100">1</text>
+        <text x="36" y="129">2</text>
+        <text x="36" y="158">3</text>
+        <text x="36" y="187">4</text>
+        <text x="36" y="216">5</text>
+        <text x="36" y="245">6</text>
+        <text x="36" y="274">7</text>
+      </g>
+      <text x="60" y="100"><tspan fill="#D69069">class</tspan> Notebook {</text>
+      <text x="82" y="129" fill="#8C8B89">// Label the next page</text>
+      <text x="82" y="158">String <tspan fill="#5BAAF5" font-weight="normal">nextPage</tspan>(<tspan fill="#D69069">int</tspan> page) {</text>
+      <text x="104" y="187"><tspan fill="#D69069">int</tspan> next = page + <tspan fill="#39B2BF">1</tspan>;</text>
+      <text x="104" y="216"><tspan fill="#D69069">return</tspan> <tspan fill="#71B47C">"Page "</tspan> + next;</text>
+      <text x="82" y="245">}</text>
+      <text x="60" y="274">}</text>
+    </g>
+  </g>
+</svg>
